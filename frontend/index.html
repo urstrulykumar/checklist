@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Data Health Checklist</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header class="app-header">
+      <div>
+        <h1>Data Health Checklist</h1>
+        <p class="app-subtitle">
+          Track critical daily checks for your data pipelines, finance runs, and ops tasks.
+        </p>
+      </div>
+    </header>
+
+    <section id="new-item">
+      <h2>Add checklist item</h2>
+      <form id="item-form">
+        <input id="item-title" type="text" placeholder="Title" required />
+        <input id="item-notes" type="text" placeholder="Notes (optional)" />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="today">
+      <div class="section-header-row">
+        <h2>Today</h2>
+        <div id="today-date"></div>
+      </div>
+      <div class="checklist-card">
+        <ul id="today-list"></ul>
+      </div>
+    </section>
+
+    <section id="all-items">
+      <h2>All items</h2>
+      <div class="checklist-card">
+        <ul id="items-list" class="all-items-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
